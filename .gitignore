@@ -79,6 +79,3 @@ logs/
 # Misc
 .cache/
 .parcel-cache/
-
-# Video script - not for public repo
-VIDEO_SCRIPT_AND_ARCHITECTURE.md
