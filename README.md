@@ -199,18 +199,6 @@ integration tests (upload, dedup, chat streaming with citations, metrics).
 The Groq network call is mocked in tests — everything else runs against the
 real pipeline.
 
-## Demo script (60 seconds)
-
-1. **0–10s** — Open the app, show the clean welcome screen.
-2. **10–20s** — Drag-and-drop 2 documents onto the dropzone.
-3. **20–30s** — Point out the live status badges (Extracting → Indexing → Ready).
-4. **30–40s** — Ask a direct factual question grounded in the docs.
-5. **40–50s** — Show the streamed answer arriving token-by-token, with citation chips.
-6. **50–60s** — Click a citation, show the source excerpt + page number modal.
-
-Bonus: ask one question clearly *not* covered by the documents to show the
-bot refusing to hallucinate ("I couldn't find enough information...").
-
 ## Known limitations
 
 - **Caching/metadata storage is in-memory**, not Redis/Postgres — fine for a
